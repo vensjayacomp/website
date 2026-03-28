@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paket CCTV Management - Vens Jaya</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#121118",
+              "on-primary": "#ffffff",
+              "primary-fixed": "#e3dfff",
+              "on-secondary-fixed": "#134e4a",
+              "inverse-on-surface": "#f3eff9",
+              "secondary-container": "#ccfbf1",
+              "on-secondary": "#ffffff",
+              "tertiary": "#7c3aed",
+              "on-secondary-fixed-variant": "#0f766e",
+              "surface-bright": "#ffffff",
+              "surface-container-low": "#fcf8ff",
+              "surface-dim": "#f6f5f8",
+              "tertiary-container": "#ede9fe",
+              "on-surface-variant": "#474552",
+              "on-primary-container": "#ffffff",
+              "surface-tint": "#1c0783",
+              "on-tertiary-fixed": "#3d0700",
+              "secondary-fixed": "#ccfbf1",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#7d2c18",
+              "on-secondary-container": "#115e59",
+              "primary-container": "#150560",
+              "primary-fixed-dim": "#c4c0ff",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#131022",
+              "secondary": "#0d9488",
+              "outline-variant": "#e5e7eb",
+              "on-error": "#ffffff",
+              "surface-variant": "#ffffff",
+              "on-surface": "#121118",
+              "tertiary-fixed": "#ffdad2",
+              "primary": "#1c0783",
+              "inverse-primary": "#c4c0ff",
+              "surface-container": "#f6f5f8",
+              "surface": "#ffffff",
+              "on-primary-fixed": "#120068",
+              "surface-container-highest": "#e5e1eb",
+              "on-tertiary-container": "#5b21b6",
+              "on-primary-fixed-variant": "#3e36a2",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#ffb4a3",
+              "secondary-fixed-dim": "#99f6e4",
+              "outline": "#787584",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#f0ecf6",
+              "background": "#f6f5f8"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px"},
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+              'glow': '0 0 15px rgba(28, 7, 131, 0.3)',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f6f5f8; color: #121118; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 flex flex-col bg-slate-50 border-r border-slate-200 z-50">
+<div class="p-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center shadow-glow">
+<span class="material-symbols-outlined text-white" data-icon="security">security</span>
+</div>
+<div>
+<h1 class="text-xl font-extrabold tracking-tight text-indigo-900">Vens Jaya</h1>
+<p class="text-[10px] tracking-widest uppercase text-slate-500 font-bold">Security Solutions</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-1 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-medium">Statistics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-indigo-50 text-indigo-700 border-r-4 border-indigo-700 font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="videocam">videocam</span>
+<span class="font-medium">Paket CCTV</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-medium">Articles</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span class="font-medium">Invoices</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="request_quote">request_quote</span>
+<span class="font-medium">Quotations</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+<span class="font-medium">Letters of Delivery</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-100">
+<button class="w-full flex items-center justify-center gap-2 bg-primary text-white py-3 rounded-xl font-bold shadow-soft hover:-translate-y-1 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add_circle">add_circle</span>
+                Generate Report
+            </button>
+<div class="mt-4 space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-indigo-600 text-sm" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+                    Settings
+                </a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-error text-sm" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="logout">logout</span>
+                    Logout
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- TopNavBar Shell -->
+<header class="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm flex justify-between items-center h-16 px-8">
+<div class="flex items-center flex-1 max-w-xl">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/20" placeholder="Search packages, brands, or IDs..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center text-slate-500 hover:bg-slate-50 rounded-full transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-500 hover:bg-slate-50 rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span>
+</button>
+<div class="h-8 w-px bg-slate-200 mx-2"></div>
+<div class="flex items-center gap-3">
+<div class="text-right hidden sm:block">
+<p class="text-xs font-bold text-indigo-900">Admin Profile</p>
+<p class="text-[10px] text-slate-500">Super Admin</p>
+</div>
+<img alt="Admin Profile" class="w-10 h-10 rounded-full border-2 border-white shadow-sm" data-alt="Professional male admin profile avatar portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJs1Bp48K31TkzGpS-vpwMo83lXFxiclvfcu4mTkU51Qr_ElbRpM_lj5htnIqGbKVUryCl_4o-KKL2-b0SmdWCq7tpezmMOVkluiTrW5RLxE9NR5uMRInvjIgCO-YcGc2rbWBSDYcZdIbcgvaxi1Wyk0Ytowxk5P-AGur33GYu2hYO2vQtOfDbRe0bFbAOtM8CIJ1CuYnXWMKwR6M4WCn5b4TVE4Hi_u30CfdXui4UsvDKXMlnWG5ztNNkd03Q_e5C6tH7A2myNatE"/>
+</div>
+</div>
+</header>
+<!-- Canvas Content -->
+<div class="p-8">
+<div class="flex justify-between items-end mb-8">
+<div>
+<p class="text-[12px] tracking-widest uppercase font-bold text-indigo-600 mb-1">Management Portal</p>
+<h2 class="text-3xl font-bold tracking-tight text-indigo-950">Paket CCTV</h2>
+</div>
+<button class="bg-primary text-white px-6 py-3 rounded-xl font-bold shadow-glow flex items-center gap-2 hover:-translate-y-1 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    Add New Package
+                </button>
+</div>
+<!-- Bento Stats Overview -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="bg-white p-6 rounded-2xl shadow-soft border border-slate-100 flex items-center gap-5">
+<div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<div>
+<p class="text-slate-500 text-sm font-medium">Home Packages</p>
+<p class="text-2xl font-bold text-indigo-950">12 Active</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-soft border border-slate-100 flex items-center gap-5">
+<div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="business">business</span>
+</div>
+<div>
+<p class="text-slate-500 text-sm font-medium">Business Tier</p>
+<p class="text-2xl font-bold text-indigo-950">8 Active</p>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-soft border border-slate-100 flex items-center gap-5">
+<div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="factory">factory</span>
+</div>
+<div>
+<p class="text-slate-500 text-sm font-medium">Industrial Units</p>
+<p class="text-2xl font-bold text-indigo-950">5 Active</p>
+</div>
+</div>
+</div>
+<!-- Management Table Section -->
+<div class="bg-white rounded-2xl shadow-soft overflow-hidden border border-slate-100">
+<div class="p-6 border-b border-slate-100 flex justify-between items-center">
+<h3 class="text-lg font-bold text-indigo-950">Active Inventory</h3>
+<div class="flex gap-2">
+<button class="p-2 text-slate-400 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="sort">sort</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-slate-50">
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500">Brand &amp; Package</th>
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500">Category</th>
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500">Price (IDR)</th>
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500">Features</th>
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500 text-center">Status</th>
+<th class="px-6 py-4 text-[12px] font-bold uppercase tracking-widest text-slate-500 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100">
+<!-- Row 1 -->
+<tr class="hover:bg-slate-50/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-indigo-100 flex items-center justify-center text-indigo-700 font-black text-xs">HK</div>
+<div>
+<p class="font-bold text-indigo-950">Hikvision Smart Home</p>
+<p class="text-xs text-slate-400">ID: PKG-001-HK</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-bold rounded-full">Home</span>
+</td>
+<td class="px-6 py-5 font-bold text-indigo-950">2.450.000</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary" title="4 Channels"></span>
+<span class="w-2 h-2 rounded-full bg-secondary" title="1080p"></span>
+<span class="w-2 h-2 rounded-full bg-secondary" title="App Link"></span>
+<span class="w-2 h-2 rounded-full bg-slate-200" title="Night Vision"></span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-slate-400 hover:text-indigo-600"><span class="material-symbols-outlined text-xl" data-icon="edit">edit</span></button>
+<button class="p-2 text-slate-400 hover:text-error"><span class="material-symbols-outlined text-xl" data-icon="delete">delete</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-slate-50/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-teal-100 flex items-center justify-center text-teal-700 font-black text-xs">DH</div>
+<div>
+<p class="font-bold text-indigo-950">Dahua Biz-Pro</p>
+<p class="text-xs text-slate-400">ID: PKG-002-DH</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 bg-teal-50 text-teal-700 text-xs font-bold rounded-full">Business</span>
+</td>
+<td class="px-6 py-5 font-bold text-indigo-950">8.900.000</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-slate-400 hover:text-indigo-600"><span class="material-symbols-outlined text-xl" data-icon="edit">edit</span></button>
+<button class="p-2 text-slate-400 hover:text-error"><span class="material-symbols-outlined text-xl" data-icon="delete">delete</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-slate-50/50 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-amber-100 flex items-center justify-center text-amber-700 font-black text-xs">UN</div>
+<div>
+<p class="font-bold text-indigo-950">Uniview Factory Elite</p>
+<p class="text-xs text-slate-400">ID: PKG-003-UN</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 bg-amber-50 text-amber-700 text-xs font-bold rounded-full">Industrial</span>
+</td>
+<td class="px-6 py-5 font-bold text-indigo-950">24.500.000</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex justify-center">
+<div class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-slate-400 hover:text-indigo-600"><span class="material-symbols-outlined text-xl" data-icon="edit">edit</span></button>
+<button class="p-2 text-slate-400 hover:text-error"><span class="material-symbols-outlined text-xl" data-icon="delete">delete</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 bg-slate-50 flex justify-between items-center text-sm text-slate-500 font-medium">
+<p>Showing 3 of 25 packages</p>
+<div class="flex gap-2">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 bg-white hover:bg-indigo-50 transition-colors">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 bg-white hover:bg-indigo-50 transition-colors">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 bg-white hover:bg-indigo-50 transition-colors">3</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg border border-slate-200 bg-white hover:bg-indigo-50 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Management Form (Floating Card Style) -->
+<div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 bg-white rounded-2xl shadow-soft border border-slate-100 overflow-hidden">
+<div class="p-6 border-b border-slate-100">
+<h3 class="text-lg font-bold text-indigo-950">Package Detail Editor</h3>
+<p class="text-sm text-slate-500">Selected: Hikvision Smart Home (PKG-001-HK)</p>
+</div>
+<div class="p-8 space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-[12px] font-bold uppercase tracking-widest text-slate-500">Brand Name</label>
+<input class="w-full px-4 py-3 bg-slate-50 border-none rounded-xl focus:ring-2 focus:ring-primary/20 font-medium" type="text" value="Hikvision"/>
+</div>
+<div class="space-y-2">
+<label class="text-[12px] font-bold uppercase tracking-widest text-slate-500">Category</label>
+<select class="w-full px-4 py-3 bg-slate-50 border-none rounded-xl focus:ring-2 focus:ring-primary/20 font-medium">
+<option selected="">Home</option>
+<option>Business</option>
+<option>Industrial</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-[12px] font-bold uppercase tracking-widest text-slate-500">Price (IDR)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 font-bold">Rp</span>
+<input class="w-full pl-12 pr-4 py-3 bg-slate-50 border-none rounded-xl focus:ring-2 focus:ring-primary/20 font-bold text-indigo-900" type="text" value="2.450.000"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-[12px] font-bold uppercase tracking-widest text-slate-500">Package Status</label>
+<div class="flex items-center gap-4 py-3">
+<label class="flex items-center gap-2 cursor-pointer">
+<input checked="" class="text-primary focus:ring-primary" name="status" type="radio"/>
+<span class="text-sm font-medium text-slate-700">Active</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-slate-400 focus:ring-slate-400" name="status" type="radio"/>
+<span class="text-sm font-medium text-slate-700">Inactive</span>
+</label>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<label class="text-[12px] font-bold uppercase tracking-widest text-slate-500">Feature Checklist</label>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input checked="" class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">4 Channels</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input checked="" class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">1080p FHD</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input checked="" class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">Mobile App</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">Night Vision</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">Cloud Rec</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">Audio 2-way</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl">
+<input class="rounded-md border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-xs font-bold text-slate-700">AI Detect</span>
+</div>
+<button class="flex items-center justify-center gap-2 p-3 border-2 border-dashed border-slate-200 rounded-xl text-slate-400 hover:border-indigo-300 hover:text-indigo-600 transition-all group">
+<span class="material-symbols-outlined text-xs" data-icon="add">add</span>
+<span class="text-xs font-bold">More</span>
+</button>
+</div>
+</div>
+<div class="pt-6 border-t border-slate-100 flex justify-end gap-3">
+<button class="px-6 py-3 rounded-xl font-bold border-2 border-slate-200 text-slate-600 hover:bg-slate-50 transition-colors">Discard Changes</button>
+<button class="px-8 py-3 rounded-xl font-bold bg-primary text-white shadow-glow hover:-translate-y-1 transition-all">Save Package Info</button>
+</div>
+</div>
+</div>
+<!-- Quick Preview Card -->
+<div class="space-y-6">
+<div class="bg-indigo-900 rounded-2xl p-8 text-white shadow-2xl relative overflow-hidden group">
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-all"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md rounded-lg text-[10px] font-black uppercase tracking-widest">Preview Card</span>
+<span class="material-symbols-outlined text-white/50" data-icon="visibility">visibility</span>
+</div>
+<h4 class="text-2xl font-black mb-1">Hikvision</h4>
+<p class="text-indigo-200 font-medium mb-8">Smart Home Series</p>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    4 Channels Digital Recording
+                                </div>
+<div class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    1080p Crystal Clear Image
+                                </div>
+<div class="flex items-center gap-3 text-sm font-medium opacity-50">
+<span class="material-symbols-outlined" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+                                    Advanced Night Vision
+                                </div>
+</div>
+<div class="pt-6 border-t border-white/10 flex justify-between items-end">
+<div>
+<p class="text-[10px] text-indigo-300 font-bold uppercase tracking-widest">Start From</p>
+<p class="text-2xl font-black">Rp 2.45M</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-100">
+<h4 class="font-bold text-indigo-950 mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-indigo-600" data-icon="history">history</span>
+                            Recent Activity
+                        </h4>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="w-1 h-8 bg-teal-500 rounded-full"></div>
+<div>
+<p class="text-xs font-bold text-indigo-950">Package Updated</p>
+<p class="text-[10px] text-slate-500">Hikvision Smart Home • 2m ago</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-1 h-8 bg-indigo-500 rounded-full"></div>
+<div>
+<p class="text-xs font-bold text-indigo-950">New Package Added</p>
+<p class="text-[10px] text-slate-500">Uniview Elite • 4h ago</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-1 h-8 bg-amber-500 rounded-full"></div>
+<div>
+<p class="text-xs font-bold text-indigo-950">Status Toggled</p>
+<p class="text-[10px] text-slate-500">Dahua Biz-Pro • 1d ago</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
