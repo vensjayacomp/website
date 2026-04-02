@@ -16,6 +16,7 @@ export default function AdminSidebar() {
 
   const links = [
     { name: 'Statistics', href: '/admin/statistik', icon: 'leaderboard' },
+    { name: 'Live Chat', href: '/admin/chat', icon: 'forum' },
     { name: 'Paket CCTV', href: '/admin/paket-cctv', icon: 'videocam' },
     { name: 'Brands', href: '/admin/brands', icon: 'branding_watermark' },
     { name: 'Articles', href: '/admin/artikel', icon: 'auto_awesome' },
