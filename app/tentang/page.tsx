@@ -83,6 +83,7 @@ export default function TentangPage() {
                     fill 
                     className="object-cover" 
                     unoptimized 
+                    sizes="(max-width: 768px) 100vw, 400px"
                   />
                 </div>
               </div>
@@ -173,6 +174,7 @@ export default function TentangPage() {
                     fill 
                     className="object-contain opacity-40 group-hover:opacity-100 transition-opacity" 
                     unoptimized 
+                    sizes="150px"
                   />
                 </div>
               </div>

@@ -11,10 +11,11 @@ const WHATSAPP_URL =
 
 const navLinks = [
   { label: "Beranda", href: "/" },
-  { label: "Produk & Portofolio", href: "/produk" },
+  // { label: "Produk & Portofolio", href: "/produk" },
   { label: "Paket CCTV", href: "/paket" },
   { label: "Layanan", href: "/layanan" },
   { label: "Tentang Kami", href: "/tentang" },
+  { label: "Berita", href: "/news" },
   { label: "Kontak", href: "/kontak" },
 ];
 

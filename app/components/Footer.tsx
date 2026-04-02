@@ -5,6 +5,7 @@ const companyLinks = [
   { label: "Tentang Kami", href: "/tentang" },
   { label: "Hubungi Kami", href: "/kontak" },
   { label: "Produk & Portofolio", href: "/produk" },
+  { label: "Berita", href: "/news" },
   { label: "Kebijakan Privasi", href: "#" },
 ];
 

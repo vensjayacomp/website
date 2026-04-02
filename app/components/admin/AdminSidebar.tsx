@@ -2,16 +2,24 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
+import { supabase } from '@/lib/supabase';
 
 export default function AdminSidebar() {
   const pathname = usePathname();
+  const router = useRouter();
+
+  const handleLogout = async () => {
+    await supabase.auth.signOut();
+    router.replace('/login');
+  };
 
   const links = [
     { name: 'Statistics', href: '/admin/statistik', icon: 'leaderboard' },
     { name: 'Paket CCTV', href: '/admin/paket-cctv', icon: 'videocam' },
     { name: 'Brands', href: '/admin/brands', icon: 'branding_watermark' },
     { name: 'Articles', href: '/admin/artikel', icon: 'auto_awesome' },
+    { name: 'Media Library', href: '/admin/media', icon: 'perm_media' },
     { name: 'Invoices', href: '#', icon: 'receipt_long' },
     { name: 'Quotations', href: '#', icon: 'request_quote' },
     { name: 'Letters of Delivery', href: '#', icon: 'local_shipping' },
@@ -66,10 +74,13 @@ export default function AdminSidebar() {
           <span className="material-symbols-outlined text-lg">settings</span>
           <span className="text-sm font-medium">Settings</span>
         </Link>
-        <Link href="#" className="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-error transition-colors">
+        <button
+          onClick={handleLogout}
+          className="w-full flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-error transition-colors cursor-pointer"
+        >
           <span className="material-symbols-outlined text-lg">logout</span>
           <span className="text-sm font-medium">Logout</span>
-        </Link>
+        </button>
       </div>
     </aside>
   );

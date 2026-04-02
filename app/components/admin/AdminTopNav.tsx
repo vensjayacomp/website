@@ -1,6 +1,13 @@
 import Image from 'next/image';
+import type { Database } from '@/lib/database.types';
 
-export default function AdminTopNav() {
+type AdminProfile = Database['public']['Tables']['admin_profiles']['Row'];
+
+interface AdminTopNavProps {
+  profile?: AdminProfile | null;
+}
+
+export default function AdminTopNav({ profile }: AdminTopNavProps) {
   return (
     <header className="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm flex justify-between items-center h-16 px-8">
       <div className="flex items-center flex-1 max-w-xl">
@@ -26,16 +33,16 @@ export default function AdminTopNav() {
         <div className="h-8 w-px bg-slate-200 mx-2"></div>
         <div className="flex items-center gap-3">
           <div className="text-right hidden sm:block">
-            <p className="text-xs font-bold text-indigo-900">Admin Profile</p>
-            <p className="text-[10px] text-slate-500">Super Admin</p>
+            <p className="text-xs font-bold text-indigo-900">
+              {profile?.full_name ?? 'Admin'}
+            </p>
+            <p className="text-[10px] text-slate-500 capitalize">
+              {profile?.role ?? 'admin'}
+            </p>
           </div>
-          <Image
-            alt="Admin Profile"
-            className="w-10 h-10 rounded-full border-2 border-white shadow-sm object-cover"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJs1Bp48K31TkzGpS-vpwMo83lXFxiclvfcu4mTkU51Qr_ElbRpM_lj5htnIqGbKVUryCl_4o-KKL2-b0SmdWCq7tpezmMOVkluiTrW5RLxE9NR5uMRInvjIgCO-YcGc2rbWBSDYcZdIbcgvaxi1Wyk0Ytowxk5P-AGur33GYu2hYO2vQtOfDbRe0bFbAOtM8CIJ1CuYnXWMKwR6M4WCn5b4TVE4Hi_u30CfdXui4UsvDKXMlnWG5ztNNkd03Q_e5C6tH7A2myNatE"
-            width={40}
-            height={40}
-          />
+          <div className="w-10 h-10 rounded-full border-2 border-white shadow-sm bg-primary flex items-center justify-center text-white font-bold text-sm">
+            {(profile?.full_name ?? 'A').charAt(0).toUpperCase()}
+          </div>
         </div>
       </div>
     </header>
